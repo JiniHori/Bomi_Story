@@ -1,5 +1,5 @@
 const CACHE_PREFIX = 'bomi-';
-const CACHE_NAME = 'bomi-live-v19';
+const CACHE_NAME = 'bomi-live-v20';
 const SUPPLIES_SOURCE = 'https://raw.githubusercontent.com/JiniHori/Bomi_Story/main/supplies.html';
 const PRECACHE_ASSETS = [
   './',
@@ -7,6 +7,7 @@ const PRECACHE_ASSETS = [
   './blood-pressure.html',
   './bomi-live.js',
   './prep.html',
+  './postpartum-care.html',
   './babyfair.html',
   './newborn-family-guide.html',
   './manifest.json',
